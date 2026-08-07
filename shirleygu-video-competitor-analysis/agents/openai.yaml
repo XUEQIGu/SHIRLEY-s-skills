@@ -1,0 +1,7 @@
+interface:
+  display_name: "ShirleyGu Video Competitor Analysis"
+  short_description: "Analyze short-video competitors with scores, tags, and sharp notes."
+  default_prompt: "Use $shirleygu-video-competitor-analysis to review this short-video link, score it, tag it, and organize it into the standard analysis table."
+
+policy:
+  allow_implicit_invocation: true
